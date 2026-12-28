@@ -1,0 +1,1323 @@
+{
+ "updated": "2026-12-29T00:00:00+09:00",
+ "season": "M-9",
+ "rule": "M-D",
+ "ends": "2027-01-06T10:59:00+09:00",
+ "base": [
+  35,
+  61
+ ],
+ "teams": [
+  {
+   "s": "M-D",
+   "r": "월간 챌린지 3위",
+   "p": "せっきー",
+   "v": "레이팅 1875",
+   "d": "2026-12-21",
+   "u": "https://pkmn-ys1224.hatenablog.com/entry/2026/12/21/221209",
+   "t": [
+    {
+     "k": "lucario",
+     "i": "lucarionitez",
+     "a": "innerfocus",
+     "n": "timid",
+     "e": [
+      1,
+      0,
+      0,
+      32,
+      1,
+      32
+     ],
+     "m": [
+      "aurasphere",
+      "steelbeam",
+      "darkpulse",
+      "nastyplot"
+     ]
+    },
+    {
+     "k": "charizard",
+     "i": "charizarditex",
+     "a": "blaze",
+     "n": "jolly",
+     "e": [
+      6,
+      32,
+      0,
+      0,
+      0,
+      28
+     ],
+     "m": [
+      "flareblitz",
+      "dragonclaw",
+      "thunderpunch",
+      "dragondance"
+     ]
+    },
+    {
+     "k": "hippowdon",
+     "i": "sitrusberry",
+     "a": "sandstream",
+     "n": "impish",
+     "e": [
+      32,
+      0,
+      12,
+      0,
+      22,
+      0
+     ],
+     "m": [
+      "earthquake",
+      "stealthrock",
+      "yawn",
+      "whirlwind"
+     ]
+    },
+    {
+     "k": "latios",
+     "i": "choicescarf",
+     "a": "levitate",
+     "n": "timid",
+     "e": [
+      4,
+      0,
+      1,
+      32,
+      1,
+      28
+     ],
+     "m": [
+      "dracometeor",
+      "lusterpurge",
+      "flipturn",
+      "trick"
+     ]
+    },
+    {
+     "k": "meowscarada",
+     "i": "focussash",
+     "a": "overgrow",
+     "n": "jolly",
+     "e": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "m": [
+      "flowertrick",
+      "knockoff",
+      "tripleaxel",
+      "suckerpunch"
+     ]
+    },
+    {
+     "k": "primarina",
+     "i": "assaultvest",
+     "a": "torrent",
+     "n": "modest",
+     "e": [
+      32,
+      0,
+      10,
+      14,
+      0,
+      10
+     ],
+     "m": [
+      "sparklingaria",
+      "moonblast",
+      "energyball",
+      "aquajet"
+     ]
+    }
+   ],
+   "avg": 60
+  },
+  {
+   "s": "M-C",
+   "r": "시즌 1위",
+   "p": "モーガン",
+   "v": "레이팅 2498 (2위 らりを도 같은 파티)",
+   "d": "2026-12-02",
+   "u": "https://note.com/pokemons2/n/n0486fb758a66",
+   "t": [
+    {
+     "k": "lucario",
+     "i": "lucarionitez",
+     "a": "innerfocus",
+     "n": "modest",
+     "e": [
+      21,
+      0,
+      0,
+      28,
+      9,
+      8
+     ],
+     "m": [
+      "aurasphere",
+      "steelbeam",
+      "darkpulse",
+      "flashcannon"
+     ]
+    },
+    {
+     "k": "charizard",
+     "i": "charizarditey",
+     "a": "blaze",
+     "n": "modest",
+     "e": [
+      28,
+      0,
+      7,
+      11,
+      0,
+      20
+     ],
+     "m": [
+      "flamethrower",
+      "airslash",
+      "solarbeam",
+      "roost"
+     ]
+    },
+    {
+     "k": "garchomp",
+     "i": "sitrusberry",
+     "a": "roughskin",
+     "n": "impish",
+     "e": [
+      32,
+      0,
+      18,
+      0,
+      11,
+      5
+     ],
+     "m": [
+      "earthquake",
+      "dragontail",
+      "stealthrock",
+      "spikes"
+     ]
+    },
+    {
+     "k": "snorlax",
+     "i": "leftovers",
+     "a": "immunity",
+     "n": "relaxed",
+     "e": [
+      28,
+      0,
+      32,
+      0,
+      6,
+      0
+     ],
+     "m": [
+      "icebeam",
+      "earthquake",
+      "yawn",
+      "protect"
+     ]
+    },
+    {
+     "k": "ninetalesalola",
+     "i": "lightclay",
+     "a": "snowwarning",
+     "n": "timid",
+     "e": [
+      11,
+      0,
+      22,
+      0,
+      1,
+      32
+     ],
+     "m": [
+      "freezedry",
+      "auroraveil",
+      "encore",
+      "painsplit"
+     ]
+    },
+    {
+     "k": "basculegion",
+     "i": "mysticwater",
+     "a": "adaptability",
+     "n": "adamant",
+     "e": [
+      9,
+      31,
+      7,
+      0,
+      19,
+      0
+     ],
+     "m": [
+      "wavecrash",
+      "lastrespects",
+      "flipturn",
+      "aquajet"
+     ]
+    }
+   ],
+   "avg": 55
+  },
+  {
+   "s": "M-C",
+   "r": "시즌 8위",
+   "p": "ミカサ",
+   "v": "레이팅 2443",
+   "d": "2026-12-05",
+   "u": "https://oniyan0916.hatenablog.com/entry/2026/12/05/212923",
+   "t": [
+    {
+     "k": "scovillain",
+     "i": "leftovers",
+     "a": "moody",
+     "n": "timid",
+     "e": [
+      21,
+      0,
+      28,
+      0,
+      2,
+      15
+     ],
+     "m": [
+      "flamethrower",
+      "leechseed",
+      "protect",
+      "substitute"
+     ]
+    },
+    {
+     "k": "clefable",
+     "i": "clefablite",
+     "a": "unaware",
+     "n": "calm",
+     "e": [
+      31,
+      0,
+      0,
+      0,
+      22,
+      13
+     ],
+     "m": [
+      "moonblast",
+      "stealthrock",
+      "thunderwave",
+      "moonlight"
+     ]
+    },
+    {
+     "k": "ditto",
+     "i": "focussash",
+     "a": "imposter",
+     "n": "gentle",
+     "e": [
+      32,
+      0,
+      0,
+      2,
+      32,
+      0
+     ],
+     "m": [
+      "transform"
+     ]
+    },
+    {
+     "k": "kangaskhan",
+     "i": "kangaskhanite",
+     "a": "scrappy",
+     "n": "adamant",
+     "e": [
+      27,
+      32,
+      0,
+      0,
+      3,
+      4
+     ],
+     "m": [
+      "bodyslam",
+      "earthquake",
+      "icepunch",
+      "suckerpunch"
+     ]
+    },
+    {
+     "k": "gholdengo",
+     "i": "airballoon",
+     "a": "goodasgold",
+     "n": "timid",
+     "e": [
+      9,
+      0,
+      0,
+      32,
+      0,
+      25
+     ],
+     "m": [
+      "makeitrain",
+      "shadowball",
+      "thunderbolt",
+      "nastyplot"
+     ]
+    },
+    {
+     "k": "basculegion",
+     "i": "choicescarf",
+     "a": "adaptability",
+     "n": "jolly",
+     "e": [
+      0,
+      32,
+      2,
+      0,
+      0,
+      32
+     ],
+     "m": [
+      "wavecrash",
+      "lastrespects",
+      "flipturn",
+      "aquajet"
+     ],
+     "q": "a"
+    }
+   ],
+   "avg": 61
+  },
+  {
+   "s": "M-C",
+   "r": "시즌 9위",
+   "p": "PERIOD.(そら)",
+   "v": "레이팅 2441",
+   "d": "2026-12-03",
+   "u": "https://sso-061.hatenablog.com/entry/2026/12/03/204950",
+   "t": [
+    {
+     "k": "venusaur",
+     "i": "venusaurite",
+     "a": "overgrow",
+     "n": "modest",
+     "e": [
+      32,
+      0,
+      0,
+      30,
+      1,
+      3
+     ],
+     "m": [
+      "gigadrain",
+      "sludgebomb",
+      "earthpower",
+      "synthesis"
+     ],
+     "q": "a"
+    },
+    {
+     "k": "glimmora",
+     "i": "leftovers",
+     "a": "corrosion",
+     "n": "calm",
+     "e": [
+      31,
+      0,
+      2,
+      0,
+      32,
+      1
+     ],
+     "m": [
+      "powergem",
+      "earthpower",
+      "toxic",
+      "spikyshield"
+     ]
+    },
+    {
+     "k": "corviknight",
+     "i": "rockyhelmet",
+     "a": "pressure",
+     "n": "relaxed",
+     "e": [
+      32,
+      0,
+      32,
+      0,
+      2,
+      0
+     ],
+     "m": [
+      "bravebird",
+      "uturn",
+      "irondefense",
+      "roost"
+     ]
+    },
+    {
+     "k": "greninja",
+     "i": "greninjite",
+     "a": "protean",
+     "n": "modest",
+     "e": [
+      2,
+      0,
+      0,
+      32,
+      1,
+      31
+     ],
+     "m": [
+      "darkpulse",
+      "icebeam",
+      "grassknot",
+      "mudshot"
+     ]
+    },
+    {
+     "k": "bellibolt",
+     "i": "sitrusberry",
+     "a": "electromorphosis",
+     "n": "calm",
+     "e": [
+      31,
+      0,
+      2,
+      1,
+      27,
+      5
+     ],
+     "m": [
+      "voltswitch",
+      "thunderbolt",
+      "soak",
+      "slackoff"
+     ]
+    },
+    {
+     "k": "garchomp",
+     "i": "lifeorb",
+     "a": "roughskin",
+     "n": "adamant",
+     "e": [
+      16,
+      31,
+      1,
+      0,
+      0,
+      18
+     ],
+     "m": [
+      "outrage",
+      "earthquake",
+      "stealthrock",
+      "sleeptalk"
+     ]
+    }
+   ],
+   "avg": 61
+  },
+  {
+   "s": "M-C",
+   "r": "시즌 10위",
+   "p": "Fragarach",
+   "v": "레이팅 2438",
+   "d": "2026-12-03",
+   "u": "https://ikae-poke.hatenablog.com/entry/2026/12/03/043756",
+   "t": [
+    {
+     "k": "lucario",
+     "i": "lucarionitez",
+     "a": "innerfocus",
+     "n": "modest",
+     "e": [
+      30,
+      0,
+      11,
+      16,
+      1,
+      8
+     ],
+     "m": [
+      "flashcannon",
+      "darkpulse",
+      "vacuumwave",
+      "nastyplot"
+     ]
+    },
+    {
+     "k": "archaludon",
+     "i": "redcard",
+     "a": "sturdy",
+     "n": "timid",
+     "e": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "m": [
+      "dracometeor",
+      "steelbeam",
+      "stealthrock",
+      "roar"
+     ]
+    },
+    {
+     "k": "basculegion",
+     "i": "focussash",
+     "a": "adaptability",
+     "n": "adamant",
+     "e": [
+      0,
+      28,
+      0,
+      0,
+      9,
+      29
+     ],
+     "m": [
+      "wavecrash",
+      "lastrespects",
+      "aquajet",
+      "agility"
+     ]
+    },
+    {
+     "k": "sneasler",
+     "i": "airballoon",
+     "a": "unburden",
+     "n": "adamant",
+     "e": [
+      32,
+      17,
+      17,
+      0,
+      0,
+      0
+     ],
+     "m": [
+      "closecombat",
+      "throatchop",
+      "swordsdance",
+      "taunt"
+     ]
+    },
+    {
+     "k": "greninja",
+     "i": "greninjite",
+     "a": "protean",
+     "n": "modest",
+     "e": [
+      20,
+      0,
+      1,
+      32,
+      2,
+      11
+     ],
+     "m": [
+      "icebeam",
+      "darkpulse",
+      "grassknot",
+      "taunt"
+     ]
+    },
+    {
+     "k": "vanilluxe",
+     "i": "lightclay",
+     "a": "snowwarning",
+     "n": "calm",
+     "e": [
+      32,
+      5,
+      13,
+      0,
+      12,
+      4
+     ],
+     "m": [
+      "blizzard",
+      "explosion",
+      "taunt",
+      "auroraveil"
+     ]
+    }
+   ],
+   "avg": 36
+  },
+  {
+   "s": "M-C",
+   "r": "시즌 11위",
+   "p": "さにー",
+   "v": "레이팅 2435",
+   "d": "2026-12-05",
+   "u": "https://csunny.hatenablog.com/entry/2026/12/05/115651",
+   "t": [
+    {
+     "k": "slowkinggalar",
+     "i": "lifeorb",
+     "a": "regenerator",
+     "n": "modest",
+     "e": [
+      29,
+      0,
+      5,
+      32,
+      0,
+      0
+     ],
+     "m": [
+      "sludgebomb",
+      "fireblast",
+      "icebeam",
+      "trickroom"
+     ]
+    },
+    {
+     "k": "golisopod",
+     "i": "golisopite",
+     "a": "emergencyexit",
+     "n": "brave",
+     "e": [
+      31,
+      32,
+      0,
+      0,
+      3,
+      0
+     ],
+     "m": [
+      "ironhead",
+      "uturn",
+      "drillrun",
+      "suckerpunch"
+     ]
+    },
+    {
+     "k": "garchomp",
+     "i": "lumberry",
+     "a": "roughskin",
+     "n": "jolly",
+     "e": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "m": [
+      "earthquake",
+      "scaleshot",
+      "firefang",
+      "swordsdance"
+     ]
+    },
+    {
+     "k": "rotomwash",
+     "i": "leftovers",
+     "a": "levitate",
+     "n": "bold",
+     "e": [
+      28,
+      0,
+      18,
+      0,
+      0,
+      20
+     ],
+     "m": [
+      "thunderbolt",
+      "hydropump",
+      "substitute",
+      "nastyplot"
+     ]
+    },
+    {
+     "k": "grimmsnarl",
+     "i": "lightclay",
+     "a": "prankster",
+     "n": "bold",
+     "e": [
+      31,
+      0,
+      29,
+      0,
+      6,
+      0
+     ],
+     "m": [
+      "foulplay",
+      "partingshot",
+      "reflect",
+      "lightscreen"
+     ]
+    },
+    {
+     "k": "zoroarkhisui",
+     "i": "choicescarf",
+     "a": "illusion",
+     "n": "modest",
+     "e": [
+      5,
+      0,
+      3,
+      32,
+      0,
+      26
+     ],
+     "m": [
+      "bittermalice",
+      "flamethrower",
+      "grassknot",
+      "willowisp"
+     ]
+    }
+   ],
+   "avg": 35
+  },
+  {
+   "s": "M-C",
+   "r": "시즌 30위",
+   "p": "せっきー",
+   "v": "레이팅 2386",
+   "d": "2026-12-02",
+   "u": "https://pkmn-ys1224.hatenablog.com/entry/2026/12/02/101852",
+   "t": [
+    {
+     "k": "lucario",
+     "i": "lucarionite",
+     "a": "innerfocus",
+     "n": "jolly",
+     "e": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "m": [
+      "closecombat",
+      "meteormash",
+      "bulletpunch",
+      "swordsdance"
+     ]
+    },
+    {
+     "k": "dragonite",
+     "i": "dragoninite",
+     "a": "multiscale",
+     "n": "timid",
+     "e": [
+      9,
+      0,
+      0,
+      32,
+      0,
+      25
+     ],
+     "m": [
+      "dracometeor",
+      "flamethrower",
+      "thunderbolt",
+      "extremespeed"
+     ]
+    },
+    {
+     "k": "hippowdon",
+     "i": "sitrusberry",
+     "a": "sandstream",
+     "n": "impish",
+     "e": [
+      32,
+      0,
+      3,
+      0,
+      31,
+      0
+     ],
+     "m": [
+      "earthquake",
+      "stealthrock",
+      "yawn",
+      "whirlwind"
+     ]
+    },
+    {
+     "k": "meowscarada",
+     "i": "choicescarf",
+     "a": "protean",
+     "n": "adamant",
+     "e": [
+      0,
+      27,
+      7,
+      0,
+      0,
+      32
+     ],
+     "m": [
+      "flowertrick",
+      "tripleaxel",
+      "thunderpunch",
+      "uturn"
+     ]
+    },
+    {
+     "k": "cinderace",
+     "i": "focussash",
+     "a": "libero",
+     "n": "adamant",
+     "e": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "m": [
+      "pyroball",
+      "highjumpkick",
+      "gunkshot",
+      "suckerpunch"
+     ]
+    },
+    {
+     "k": "primarina",
+     "i": "airballoon",
+     "a": "torrent",
+     "n": "modest",
+     "e": [
+      32,
+      0,
+      3,
+      17,
+      0,
+      14
+     ],
+     "m": [
+      "sparklingaria",
+      "moonblast",
+      "encore",
+      "calmmind"
+     ]
+    }
+   ],
+   "avg": 52
+  },
+  {
+   "s": "M-C",
+   "r": "시즌 48위",
+   "p": "ハルヒ",
+   "v": "",
+   "d": "2026-12-03",
+   "u": "https://wld.hatenablog.com/entry/2026/12/03/090654",
+   "t": [
+    {
+     "k": "umbreon",
+     "i": "leftovers",
+     "a": "synchronize",
+     "n": "bold",
+     "e": [
+      32,
+      0,
+      30,
+      0,
+      1,
+      3
+     ],
+     "m": [
+      "foulplay",
+      "wish",
+      "protect",
+      "yawn"
+     ]
+    },
+    {
+     "k": "toxapex",
+     "i": "shucaberry",
+     "a": "regenerator",
+     "n": "careful",
+     "e": [
+      32,
+      0,
+      10,
+      0,
+      24,
+      0
+     ],
+     "m": [
+      "poisonjab",
+      "toxicspikes",
+      "haze",
+      "recover"
+     ]
+    },
+    {
+     "k": "dragonite",
+     "i": "dragoninite",
+     "a": "multiscale",
+     "n": "modest",
+     "e": [
+      31,
+      0,
+      1,
+      1,
+      1,
+      32
+     ],
+     "m": [
+      "dracometeor",
+      "flamethrower",
+      "haze",
+      "roost"
+     ]
+    },
+    {
+     "k": "aegislash",
+     "i": "spelltag",
+     "a": "stancechange",
+     "n": "adamant",
+     "e": [
+      28,
+      30,
+      0,
+      0,
+      0,
+      8
+     ],
+     "m": [
+      "poltergeist",
+      "closecombat",
+      "shadowsneak",
+      "swordsdance"
+     ]
+    },
+    {
+     "k": "greninja",
+     "i": "greninjite",
+     "a": "protean",
+     "n": "modest",
+     "e": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "m": [
+      "icebeam",
+      "sludgewave",
+      "grassknot",
+      "mudshot"
+     ]
+    },
+    {
+     "k": "hippowdon",
+     "i": "sitrusberry",
+     "a": "sandstream",
+     "n": "impish",
+     "e": [
+      32,
+      0,
+      12,
+      0,
+      22,
+      0
+     ],
+     "m": [
+      "earthquake",
+      "yawn",
+      "stealthrock",
+      "slackoff"
+     ]
+    }
+   ],
+   "avg": 47
+  },
+  {
+   "s": "M-C",
+   "r": "시즌 50위",
+   "p": "freesia",
+   "v": "레이팅 2348",
+   "d": "2026-12",
+   "u": "https://note.com/pathetic/n/n72e4033622aa",
+   "t": [
+    {
+     "k": "hippowdon",
+     "i": "sitrusberry",
+     "a": "sandstream",
+     "n": "impish",
+     "e": [
+      32,
+      0,
+      12,
+      0,
+      22,
+      0
+     ],
+     "m": [
+      "earthquake",
+      "icefang",
+      "yawn",
+      "slackoff"
+     ]
+    },
+    {
+     "k": "dragonite",
+     "i": "dragoninite",
+     "a": "multiscale",
+     "n": "modest",
+     "e": [
+      19,
+      0,
+      0,
+      15,
+      0,
+      32
+     ],
+     "m": [
+      "dragonpulse",
+      "airslash",
+      "flamethrower",
+      "roost"
+     ]
+    },
+    {
+     "k": "aegislash",
+     "i": "spelltag",
+     "a": "stancechange",
+     "n": "brave",
+     "e": [
+      32,
+      32,
+      1,
+      0,
+      1,
+      0
+     ],
+     "m": [
+      "poltergeist",
+      "shadowsneak",
+      "sacredsword",
+      "kingsshield"
+     ]
+    },
+    {
+     "k": "starmie",
+     "i": "starminite",
+     "a": "analytic",
+     "n": "adamant",
+     "e": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "m": [
+      "liquidation",
+      "flipturn",
+      "psychocut",
+      "icespinner"
+     ],
+     "q": "a"
+    },
+    {
+     "k": "kingambit",
+     "i": "lumberry",
+     "a": "defiant",
+     "n": "adamant",
+     "e": [
+      22,
+      28,
+      0,
+      0,
+      0,
+      16
+     ],
+     "m": [
+      "kowtowcleave",
+      "suckerpunch",
+      "brickbreak",
+      "swordsdance"
+     ]
+    },
+    {
+     "k": "primarina",
+     "i": "leftovers",
+     "a": "torrent",
+     "n": "modest",
+     "e": [
+      32,
+      0,
+      19,
+      9,
+      0,
+      6
+     ],
+     "m": [
+      "sparklingaria",
+      "moonblast",
+      "aquajet",
+      "protect"
+     ],
+     "q": "n"
+    }
+   ],
+   "avg": 45
+  },
+  {
+   "s": "M-C",
+   "r": "시즌 53위",
+   "p": "まこっチャン",
+   "v": "레이팅 2347",
+   "d": "2026-12-03",
+   "u": "https://turning-point.hatenadiary.jp/entry/2026/12/03/023205",
+   "t": [
+    {
+     "k": "hippowdon",
+     "i": "sitrusberry",
+     "a": "sandstream",
+     "n": "impish",
+     "e": [
+      32,
+      0,
+      22,
+      0,
+      12,
+      0
+     ],
+     "m": [
+      "earthquake",
+      "yawn",
+      "stealthrock",
+      "slackoff"
+     ]
+    },
+    {
+     "k": "salamence",
+     "i": "salamencite",
+     "a": "intimidate",
+     "n": "adamant",
+     "e": [
+      19,
+      5,
+      0,
+      0,
+      20,
+      22
+     ],
+     "m": [
+      "thrash",
+      "earthquake",
+      "dragondance",
+      "roost"
+     ]
+    },
+    {
+     "k": "goodrahisui",
+     "i": "shucaberry",
+     "a": "gooey",
+     "n": "modest",
+     "e": [
+      20,
+      0,
+      0,
+      30,
+      0,
+      16
+     ],
+     "m": [
+      "dragonpulse",
+      "thunderbolt",
+      "flamethrower",
+      "icebeam"
+     ]
+    },
+    {
+     "k": "delphox",
+     "i": "delphoxite",
+     "a": "blaze",
+     "n": "timid",
+     "e": [
+      15,
+      0,
+      6,
+      15,
+      1,
+      29
+     ],
+     "m": [
+      "flamethrower",
+      "psychicnoise",
+      "dazzlinggleam",
+      "substitute"
+     ]
+    },
+    {
+     "k": "empoleon",
+     "i": "leftovers",
+     "a": "competitive",
+     "n": "sassy",
+     "e": [
+      32,
+      0,
+      9,
+      0,
+      25,
+      0
+     ],
+     "m": [
+      "flipturn",
+      "flashcannon",
+      "yawn",
+      "haze"
+     ]
+    },
+    {
+     "k": "rillaboom",
+     "i": "lifeorb",
+     "a": "grassysurge",
+     "n": "adamant",
+     "e": [
+      4,
+      25,
+      1,
+      0,
+      23,
+      13
+     ],
+     "m": [
+      "drumbeating",
+      "superpower",
+      "grassyglide",
+      "swordsdance"
+     ]
+    }
+   ],
+   "avg": 48
+  }
+ ]
+}
